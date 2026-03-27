@@ -1,0 +1,7 @@
+{
+  "name": "Warehouse Delivery Reporter",
+  "description": "A mobile-friendly app to report material deliveries with photo capture, synced to Google Sheets and Google Photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
